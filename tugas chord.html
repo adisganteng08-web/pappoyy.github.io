@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Armada - Mau Dibawa Kemana Chord</title>
+  <style>
+    /* --- Warna Tema Gunung --- */
+    :root {
+      --primary-color: #3a9f78; /* hijau gunung */
+      --primary-hover-color: #2f8865;
+      --secondary-color: #77c4d3; /* biru langit */
+      --text-light: #ffffff;
+      --text-dark: #2b2b2b;
+      --background-light: #f5fff9;
+      --shadow-color: rgba(0, 0, 0, 0.15);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background: url('gunung2.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: var(--text-dark);
+    }
+
+    /* --- Navbar --- */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 60px;
+      background: linear-gradient(to right, #3a9f78, #77c4d3);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    .navbar .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: var(--text-light);
+    }
+
+    .navbar ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    .navbar ul li a, .dropbtn {
+      text-decoration: none;
+      color: var(--text-light);
+      font-weight: 500;
+      transition: color 0.3s;
+      font-size: 16px;
+    }
+
+    .navbar ul li a:hover {
+      color: #e8ffe6;
+    }
+
+    .dropdown {
+      position: relative;
+    }
+
+    .dropbtn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #e8fff0;
+      min-width: 160px;
+      box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+      z-index: 1;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .dropdown-content a {
+      color: #333;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #c6f3d7;
+    }
+
+    .dropdown-content.show {
+      display: block;
+    }
+
+    /* --- Konten Tengah --- */
+    .lyrics-wrapper {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 90vh;
+      padding: 40px 20px;
+    }
+
+    .lyrics-box {
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(4px);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+      border-radius: 16px;
+      padding: 40px;
+      max-width: 800px;
+      width: 100%;
+      color: #2b2b2b;
+    }
+
+    .lyrics-box h2 {
+      text-align: center;
+      font-size: 30px;
+      color: #2f5f43;
+      margin-bottom: 20px;
+    }
+
+    pre {
+      white-space: pre-wrap;
+      font-family: 'Courier New', monospace;
+      font-size: 16px;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .chord {
+      color: #2f8865;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">Ataya Beby Adis Fadhilah</div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="tugas jadwal.html">Jadwal Pelajaran</a></li>
+      <li><a href="tugas chord.html">Lirik & Chord Lagu</a></li>
+      <li class="dropdown">
+        <button class="dropbtn" id="dropdownBtn">Menghitung ▼</button>
+        <div class="dropdown-content" id="myDropdown">
+          <a href="tugas luas adis.html">Luas</a>
+          <a href="tugas volume adis.html">Volume</a>
+        </div>
+      </li>
+      <li><a href="tugas about me.html">Tentang Saya</a></li>
+    </ul>
+  </nav>
+
+  <div class="lyrics-wrapper">
+    <div class="lyrics-box">
+      <h2>Armada - Mau Dibawa Kemana</h2>
+
+<pre>
+Intro: <span class="chord">C</span>
+
+<span class="chord">C</span>
+Semuanya telah kuberi
+<span class="chord">C</span>
+dengan kesungguhan hati
+<span class="chord">F            C</span>
+Untukmu hanya untukmu
+
+<span class="chord">C</span>
+Tak perlu kau tanya lagi
+<span class="chord">C</span>
+siapa pemilik hati ini
+<span class="chord">           F                   C G</span>
+Kau tahu pasti dirimu
+
+<span class="chord">     Dm</span>
+Tolong lihat aku
+<span class="chord">                 Fm             G</span>
+dan jawab pertanyaanku
+
+Reff:
+<span class="chord">            F              Fm                  C</span>
+Mau dibawa kemana hubungan kita
+<span class="chord">               Dm</span>
+jika kau terus menunda-nunda dan
+<span class="chord">                   Fm                    G</span>
+dan tak pernah nyatakan cinta
+<span class="chord">            F              Fm                  C</span>
+Mau dibawa kemana hubungan kita
+<span class="chord">             Dm</span>
+Ku tak akan terus jalani
+<span class="chord">            Fm               G                         C</span>
+tanpa ada ikatan pasti antara kau dan aku
+
+Intro: <span class="chord">C Dm F</span>
+
+<span class="chord">C</span>
+Tak perlu kau tanya lagi
+<span class="chord">C</span>
+siapa pemilik hati ini
+<span class="chord">           F                   C G</span>
+Kau tahu pasti dirimu
+
+<span class="chord">     Dm</span>
+Tolong lihat aku
+<span class="chord">                 Fm             G</span>
+dan jawab pertanyaanku  
+
+..Kembali ke : Reff
+</pre>
+    </div>
+  </div>
+
+  <script>
+    // Dropdown interaktif
+    const dropdownBtn = document.getElementById("dropdownBtn");
+    const dropdownContent = document.getElementById("myDropdown");
+
+    dropdownBtn.addEventListener("click", function() {
+        dropdownContent.classList.toggle("show");
+    });
+
+    window.addEventListener("click", function(event) {
+        if (!event.target.matches('.dropbtn')) {
+            if (dropdownContent.classList.contains('show')) {
+                dropdownContent.classList.remove('show');
+            }
+        }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jadwal Pelajaran - Tema Gunung</title>
+  <style>
+    /* --- Warna Tema Gunung --- */
+    :root {
+      --primary-color: #3a9f78; /* hijau gunung */
+      --primary-hover-color: #2f8865;
+      --secondary-color: #77c4d3; /* biru langit */
+      --text-light: #ffffff;
+      --text-dark: #2b2b2b;
+      --background-light: rgba(255, 255, 255, 0.85);
+      --shadow-color: rgba(0, 0, 0, 0.15);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: url('gunung5.jpg') no-repeat center center fixed; /* 🌄 Ganti sesuai gambar kamu */
+      background-size: cover;
+      color: var(--text-dark);
+      min-height: 100vh;
+    }
+
+    /* --- Navbar --- */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 60px;
+      background: linear-gradient(to right, #3a9f78, #77c4d3);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    .navbar .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: var(--text-light);
+    }
+
+    .navbar ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    .navbar ul li a,
+    .dropbtn {
+      text-decoration: none;
+      color: var(--text-light);
+      font-weight: 500;
+      transition: color 0.3s;
+      font-size: 16px;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    .navbar ul li a:hover,
+    .dropbtn:hover {
+      color: #e8ffe6;
+    }
+
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #e8fff0;
+      min-width: 160px;
+      box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+      z-index: 1;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .dropdown-content a {
+      color: #333;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #c6f3d7;
+    }
+
+    .dropdown-content.show {
+      display: block;
+    }
+
+    /* --- Bagian Tengah Gambar & Teks --- */
+    .hero-section {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero-section img {
+      width: 80%;
+      max-width: 800px;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+      margin-bottom: 30px;
+    }
+
+    .text-box {
+      background: var(--background-light);
+      border-radius: 16px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.25);
+      padding: 30px 40px;
+      width: 80%;
+      max-width: 900px;
+      backdrop-filter: blur(6px);
+    }
+
+    .text-box h1 {
+      color: #2f5f43;
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 15px;
+      margin-top: 15px;
+    }
+
+    th, td {
+      border: 1px solid rgba(0,0,0,0.1);
+      padding: 10px;
+      text-align: center;
+      background-color: rgba(255,255,255,0.9);
+    }
+
+    th {
+      background: linear-gradient(to right, #3a9f78, #77c4d3);
+      color: white;
+      font-weight: bold;
+    }
+
+    tr:nth-child(even) td {
+      background-color: rgba(240, 255, 245, 0.9);
+    }
+
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Ataya Beby Adis Fadhilah</div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="tugas jadwal.html">Jadwal Pelajaran</a></li>
+      <li><a href="tugas chord.html">Lirik & Chord Lagu</a></li>
+      <li class="dropdown">
+        <button class="dropbtn" id="dropdownBtn">Menghitung ▼</button>
+        <div class="dropdown-content" id="myDropdown">
+          <a href="tugas luas adis.html">Luas</a>
+          <a href="tugas volume adis.html">Volume</a>
+        </div>
+      </li>
+      <li><a href="tugas about me.html">Tentang Saya</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero-section">
+    <div class="text-box">
+      <h1>Jadwal Pelajaran XII DKV 1</h1>
+      <table>
+        <tr>
+          <th rowspan="2">Jam</th>
+          <th colspan="5">Hari</th>
+        </tr>
+        <tr>
+          <th>Senin</th>
+          <th>Selasa</th>
+          <th>Rabu</th>
+          <th>Kamis</th>
+          <th>Jumat</th>
+        </tr>
+        <tr>
+          <td>07:00 - 07:40</td>
+          <td>Upacara</td>
+          <td>Konsentrasi Keahlian 5</td>
+          <td>Konsentrasi Keahlian 4</td>
+          <td>Konsentrasi Keahlian 12</td>
+          <td>Pengajian</td>
+        </tr>
+        <tr>
+          <td>07:40 - 08:20</td>
+          <td>Konsentrasi Keahlian 3</td>
+          <td>Konsentrasi Keahlian 5</td>
+          <td>Konsentrasi Keahlian 4</td>
+          <td>Konsentrasi Keahlian 12</td>
+          <td>Bahasa Indonesia</td>
+        </tr>
+        <tr>
+          <td>08:20 - 09:00</td>
+          <td>Konsentrasi Keahlian 3</td>
+          <td>Konsentrasi Keahlian 5</td>
+          <td>Konsentrasi Keahlian 4</td>
+          <td>Konsentrasi Keahlian 12</td>
+          <td>Bahasa Indonesia</td>
+        </tr>
+        <tr>
+          <td>09:00 - 09:40</td>
+          <td>Konsentrasi Keahlian 3</td>
+          <td>Konsentrasi Keahlian 5</td>
+          <td>Kewirausahaan</td>
+          <td>Konsentrasi Keahlian 12</td>
+          <td>Bahasa Indonesia</td>
+        </tr>
+      </table>
+    </div>
+  </section>
+
+  <script>
+    // Dropdown interaktif
+    const dropdownBtn = document.getElementById("dropdownBtn");
+    const dropdownContent = document.getElementById("myDropdown");
+
+    dropdownBtn.addEventListener("click", function() {
+      dropdownContent.classList.toggle("show");
+    });
+
+    window.addEventListener("click", function(event) {
+      if (!event.target.matches('.dropbtn')) {
+        dropdownContent.classList.remove('show');
+      }
+    });
+  </script>
+</body>
+</html>

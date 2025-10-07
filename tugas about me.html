@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tentang Saya - Ataya</title>
+  <style>
+    /* --- Warna Tema Gunung --- */
+    :root {
+      --primary-color: #3a9f78; /* hijau gunung */
+      --primary-hover-color: #2f8865;
+      --secondary-color: #77c4d3; /* biru langit */
+      --text-light: #ffffff;
+      --text-dark: #2b2b2b;
+      --background-light: rgba(255, 255, 255, 0.85); /* lembut transparan */
+      --shadow-color: rgba(0, 0, 0, 0.2);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background: url('gunung1.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: var(--text-dark);
+    }
+
+    /* --- Navbar --- */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 60px;
+      background: linear-gradient(to right, #3a9f78, #77c4d3);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    .navbar .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: var(--text-light);
+    }
+
+    .navbar ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    .navbar ul li a, .dropbtn {
+      text-decoration: none;
+      color: var(--text-light);
+      font-weight: 500;
+      transition: color 0.3s;
+      font-size: 16px;
+    }
+
+    .navbar ul li a:hover {
+      color: #e8ffe6;
+    }
+
+    .dropdown {
+      position: relative;
+    }
+
+    .dropbtn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #e8fff0;
+      min-width: 160px;
+      box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+      z-index: 1;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .dropdown-content a {
+      color: #333;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #c6f3d7;
+    }
+
+    .dropdown-content.show {
+      display: block;
+    }
+
+    /* --- Bagian Tentang Saya --- */
+    .about-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .about-container h1 {
+      font-size: 40px;
+      color: #ffffff;
+      text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.6);
+      margin-bottom: 30px;
+    }
+
+    .image {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 30px;
+    }
+
+    .image img {
+      width: 300px;
+      height: auto;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+    }
+
+    /* Kotak teks di bawah gambar */
+    .Intro {
+      background: var(--background-light);
+      padding: 30px;
+      max-width: 800px;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+      text-align: justify;
+      line-height: 1.7;
+      color: #1f2e24;
+    }
+
+    .Intro h2 {
+      text-align: center;
+      color: #2f5f43;
+      margin-bottom: 15px;
+    }
+
+    .Intro ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .Intro li {
+      margin-bottom: 8px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">Ataya Beby Adis Fadhilah</div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="tugas jadwal.html">Jadwal Pelajaran</a></li>
+      <li><a href="tugas chord.html">Lirik & Chord Lagu</a></li>
+      <li class="dropdown">
+        <button class="dropbtn" id="dropdownBtn">Menghitung ▼</button>
+        <div class="dropdown-content" id="myDropdown">
+          <a href="tugas luas adis.html">Luas</a>
+          <a href="tugas volume adis.html">Volume</a>
+        </div>
+      </li>
+      <li><a href="tugas about me.html">Tentang Saya</a></li>
+    </ul>
+  </nav>
+
+  <!-- Bagian Tentang Saya -->
+  <div class="about-container">
+    <h1>TENTANG SAYA</h1>
+
+    <div class="image">
+      <img src="adiss.png" alt="Foto Adis">
+    </div>
+
+    <div class="Intro">
+      <h2>Sedikit Perkenalan Tentang Adis Yuk!</h2>
+      <p>
+        Nama Saya <b>Ataya Beby Adis Fadhilah</b>, saya biasa dipanggil Adis. 
+        Saya lahir di Tangerang pada tanggal 30 Juni 2008 tepatnya pada hari Senin di Rumah Sakit Hermina Tangerang. 
+        Saya anak tunggal dan tinggal di Perumnas 1 Karawaci. 
+        Hobi saya yaitu <b>memasak</b> dan <b>berenang</b>, serta memiliki cita-cita menjadi seorang <b>chef terkenal</b>.
+      </p>
+      <p>
+        Saat ini, saya sedang duduk di bangku SMK, bersekolah di <b>SMKN 1 Tangerang</b> 
+        dan mengambil jurusan <b>Desain Komunikasi Visual (DKV)</b>. 
+        Saya memilih jurusan ini karena tertarik dengan dunia film, animasi, dan desain grafis.
+        Di jurusan ini, saya belajar banyak hal seru tentang <b>pembuatan animasi, pengambilan gambar, dan desain kreatif.</b>
+      </p>
+
+      <h2>Pendidikan</h2>
+      <ul>
+        <li><b>2014 - 2020:</b> SDN Perumnas 5</li>
+        <li><b>2020 - 2023:</b> SMPN 19 Tangerang</li>
+        <li><b>2023 - 2026:</b> SMKN 1 Tangerang</li>
+      </ul>
+    </div>
+  </div>
+
+  <script>
+    // --- JavaScript untuk Dropdown Interaktif ---
+    const dropdownBtn = document.getElementById("dropdownBtn");
+    const dropdownContent = document.getElementById("myDropdown");
+
+    dropdownBtn.addEventListener("click", function() {
+      dropdownContent.classList.toggle("show");
+    });
+
+    window.addEventListener("click", function(event) {
+      if (!event.target.matches('.dropbtn')) {
+        if (dropdownContent.classList.contains('show')) {
+          dropdownContent.classList.remove('show');
+        }
+      }
+    });
+  </script>
+
+</body>
+</html>
